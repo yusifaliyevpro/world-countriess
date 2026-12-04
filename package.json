@@ -32,8 +32,6 @@
     "@heroui/system": "2.4.28",
     "@heroui/theme": "2.4.26",
     "@heroui/toast": "2.0.22",
-    "@lottiefiles/dotlottie-react": "0.22.3",
-    "@lottiefiles/react-lottie-player": "3.6.0",
     "@next/third-parties": "16.5.0",
     "@yusifaliyevpro/countries": "6.0.0",
     "fuse.js": "7.5.0",

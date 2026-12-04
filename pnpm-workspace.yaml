@@ -10,5 +10,3 @@ allowBuilds:
   "@heroui/shared-utils": true
   "@parcel/watcher": true
   "@swc/core": true
-  sharp: true
-  unrs-resolver: true
